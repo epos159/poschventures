@@ -8,6 +8,7 @@
 /apps/proseuche/index.html /apps/proseuche/ 301
 /apps/toolvault/index.html /apps/toolvault/ 301
 /apps/overdue/index.html /apps/overdue/ 301
+/apps/bpmath/index.html /apps/bpmath/ 301
 
 # Optional: no trailing slash → with trailing slash (single direction; matches typical static hosting)
 /apps/boardcalc /apps/boardcalc/ 301
@@ -15,3 +16,4 @@
 /apps/proseuche /apps/proseuche/ 301
 /apps/toolvault /apps/toolvault/ 301
 /apps/overdue /apps/overdue/ 301
+/apps/bpmath /apps/bpmath/ 301
