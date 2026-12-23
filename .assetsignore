@@ -1,0 +1,13 @@
+# Keep repo metadata and local tooling out of the public Worker assets.
+.git
+.gitignore
+.assetsignore
+.wrangler
+.dev.vars
+.dev.vars.*
+node_modules
+.DS_Store
+Thumbs.db
+.vscode
+.idea
+wrangler.jsonc
